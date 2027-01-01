@@ -2,7 +2,7 @@
 import { cpSync, mkdirSync, readFileSync, readdirSync, existsSync, rmSync, writeFileSync } from 'node:fs';
 import { marked } from 'marked';
 
-const SITE_NAME = 'Architectural Building Products';
+const SITE_NAME = 'Physical Building Component Database';
 const esc = s => s.replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
 const plain = s => s.replace(/[*\\]/g, '').replace(/\s+/g, ' ').trim();
 
