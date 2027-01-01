@@ -1,5 +1,7 @@
 # Research notes: Architectural windows
 
+**Parameters version:** 1
+
 **Status:** Draft. Based on web search summaries dated 2027-01-01; the source pages could not be opened and read in full. Check before publishing.
 
 **Scope:** North American standards and suppliers.
