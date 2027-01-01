@@ -35,8 +35,7 @@ const products = readdirSync('products').filter(f => f.endsWith('.md')).map(file
   const notes = `research/${file}`;
   const draft = !existsSync(notes) || /\*\*Status:\*\* Draft/.test(readFileSync(notes, 'utf8'));
   const text = plain(md.replace(heading[0], ''));
-  const summary = plain(md.replace(heading[0], '').trim().split('\n')[0]);
-  return { slug, md, draft, text, summary, name: plain(heading[1]) };
+  return { slug, md, draft, text, name: plain(heading[1]) };
 }).sort((a, b) => a.name.localeCompare(b.name));
 
 for (const p of products) {
@@ -48,7 +47,7 @@ for (const p of products) {
 writeFileSync('dist/index.html', layout(SITE_NAME, `<input id="search" type="search" autocomplete="off" aria-label="Search" aria-describedby="search-hint">
 <p id="search-hint">Find a building product. Search by name or description.</p>
 <ul id="results">
-${products.map(p => `<li data-text="${esc(`${p.name} ${p.text}`.toLowerCase())}"><a href="/products/${p.slug}.html">${esc(p.name)}</a><p>${esc(p.summary)}</p></li>`).join('\n')}
+${products.map(p => `<li data-text="${esc(`${p.name} ${p.text}`.toLowerCase())}"><a href="/products/${p.slug}.html">${esc(p.name)}</a></li>`).join('\n')}
 </ul>
 <p id="empty" role="status"></p>
 <script>
