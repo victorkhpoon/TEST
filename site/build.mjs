@@ -45,9 +45,8 @@ for (const p of products) {
     `<p><a href="/">All products</a></p>\n<article>\n${note}${marked.parse(p.md)}</article>`));
 }
 
-writeFileSync('dist/index.html', layout(SITE_NAME, `<h1>Find a building product</h1>
-<label for="search">Search by name or description</label>
-<input id="search" type="search" autocomplete="off">
+writeFileSync('dist/index.html', layout(SITE_NAME, `<input id="search" type="search" autocomplete="off" aria-label="Search" aria-describedby="search-hint">
+<p id="search-hint">Find a building product. Search by name or description.</p>
 <ul id="results">
 ${products.map(p => `<li data-text="${esc(`${p.name} ${p.text}`.toLowerCase())}"><a href="/products/${p.slug}.html">${esc(p.name)}</a><p>${esc(p.summary)}</p></li>`).join('\n')}
 </ul>
