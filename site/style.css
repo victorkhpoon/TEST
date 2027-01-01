@@ -1,14 +1,13 @@
 * { box-sizing: border-box; }
-body { margin: 0; font: 1.0625rem/1.6 system-ui, sans-serif; color: #111; background: #fff; }
-header { border-bottom: 1px solid #111; }
-header a { display: block; max-width: 44rem; margin: auto; padding: 1rem 1.25rem; color: inherit; font-weight: 600; text-decoration: none; }
-main { max-width: 44rem; margin: auto; padding: 2rem 1.25rem 4rem; }
+body { margin: 0; padding: 0 1.25rem 0 max(1.25rem, calc((100% - 44rem) / 4 + 0.625rem)); font: 1.0625rem/1.6 system-ui, sans-serif; color: #111; background: #fff; }
+header a { display: block; max-width: 41.5rem; padding: 1rem 0; text-transform: uppercase; color: inherit; font-weight: 600; text-decoration: none; }
+main { max-width: 41.5rem; padding: 2rem 0 4rem; }
 h1 { font-size: 2rem; line-height: 1.2; margin: 0 0 1.5rem; }
 a { color: inherit; text-underline-offset: 0.2em; }
 input { width: 100%; padding: 0.75rem; font: inherit; border: 1px solid #111; border-radius: 0; }
 #search-hint { margin: 0.5rem 0 0; font-size: 0.875rem; font-style: italic; }
-ul { list-style: none; padding: 0; margin: 2rem 0; }
-li { border-top: 1px solid #ccc; padding: 0.6rem 0; }
+ul { list-style: none; padding: 0; margin: 7.2rem 0 2rem; }
+li { padding: 0.6rem 0; }
 li a { font-size: 0.9rem; font-weight: 600; text-transform: capitalize; }
 article p { margin: 0 0 1.25rem; }
 .draft { border: 1px solid #111; padding: 0.5rem 0.75rem; }
